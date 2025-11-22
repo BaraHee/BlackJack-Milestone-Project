@@ -1,0 +1,63 @@
+This is my first fully built Python project — a simple, terminal-based Blackjack game featuring player vs dealer logic, card handling, betting, and win/lose conditions.
+
+🎮 How the Game Works
+
+You start with $20 balance.
+
+Each round you can choose to place a bet or skip betting.
+
+You receive two cards, the dealer receives two cards (one hidden).
+
+You choose to:
+
+HIT → draw another card
+
+STAY → keep your hand
+
+The goal is to get as close to 21 as possible without going over.
+
+If you bust (>21), you lose the round.
+
+If the dealer busts, you win the round.
+
+If you win, you earn back your bet + dealer’s matching bet.
+
+Simple rule-set: no splitting, no doubling down — just core Blackjack logic.
+
+🛠 Features Implemented
+
+-Full card deck system (suits, ranks, values)
+
+-Hit / Stay decision flow
+
+-Ace handling (1 or 11)
+
+-Betting system tied to player balance
+
+-Dealer bot logic
+
+-Win/loss result calculation
+
+-Clean console interface
+
+📚 What I Learned
+
+-Object-oriented programming (classes for Deck, Player, Dealer, Cards)
+
+-Game logic flow
+
+-Handling user input
+
+-Structuring a multi-function project
+
+-Debugging and problem-solving
+
+🚀 Future Improvements
+
+-Smarter dealer decision-making
+
+-Cleaner architecture
+
+-Error handling
+
+More game features (split, double down, insurance)
